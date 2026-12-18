@@ -1,0 +1,8 @@
+.env
+.DS_Store
+
+# Ignorar ficheiros SQL por defeito
+*.sql
+
+# Permitir apenas o backup preparado para entrega
+!db/backup.sql
