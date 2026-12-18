@@ -45,8 +45,8 @@ docker compose up -d
 ## Estrutura do projeto
 
 - docker-compose.yml: configuração dos três serviços.
-- db/backup.sql: cópia de segurança da base de dados.
-- wp-content/: temas, plugins e ficheiros do WordPress.
+- db/backup.sql: cópia de segurança da base de dados WordPress, preparada para partilha pública.
+- Por segurança, o backup não inclui os dados das contas de utilizador nem as sessões de autenticação. Após a restauração, é necessário configurar uma nova conta de administrador.- wp-content/: temas, plugins e ficheiros do WordPress.
 
 ## Autor
 

@@ -1,14 +1,11 @@
 .env
 .DS_Store
 
-# Ignorar ficheiros SQL por defeito
+# Ignorar backups SQL
 *.sql
 
-# Permitir apenas o backup preparado para entrega
+# Permitir o backup preparado para entrega
 !db/backup.sql
 
-# Manter backups SQL fora do repositorio publico
-db/backup.sql
-
-# Configuracoes locais do IntelliJ
+# Configurações locais do IntelliJ
 .idea/
