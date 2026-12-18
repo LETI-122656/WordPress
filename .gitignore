@@ -6,3 +6,9 @@
 
 # Permitir apenas o backup preparado para entrega
 !db/backup.sql
+
+# Manter backups SQL fora do repositorio publico
+db/backup.sql
+
+# Configuracoes locais do IntelliJ
+.idea/
